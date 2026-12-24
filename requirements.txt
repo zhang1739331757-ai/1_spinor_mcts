@@ -1,0 +1,8 @@
+# Runtime dependencies for spinor-simplify (mirrors [project].dependencies in pyproject.toml).
+# Standard installation (`pip install .`) installs these automatically.
+# For running tests or building packages, install optional dev tools: `pip install -e ".[dev]"`
+python-flint>=0.7.0
+torch>=2.0.0
+numpy>=1.24.0
+platformdirs>=4.0,<5
+tomli>=2.0,<3; python_version < "3.11"

@@ -1,0 +1,55 @@
+{
+  "schema": "spinor-simplify-model-registry-v1",
+  "models": {
+    "position_whole": {
+      "file": "position_whole.pt",
+      "schema": "forward-position-graph-transformer-v4",
+      "width": 128,
+      "num_layers": 4,
+      "n_heads": 4,
+      "term_layers": 2,
+      "cand_layers": 2,
+      "n_params": 893187,
+      "sha256": "62e1a13c2dcab3089101a8a9c86b5db6591954e0f415ec32e7eb839eca0012df",
+      "role": "Default frozen PositionModelV4 Graph-Transformer policy + horizon-conditioned whole-gain bridge value network (Arena champion)",
+      "trained_on": "6-family synthetic + forward-certified self-play curriculum with Arena gating (zero physics benchmark answers)"
+    },
+    "joint_legacy": {
+      "file": "joint.pt",
+      "schema": "demo-typed-DAG-message-passing-policy-success-cost-v1",
+      "width": 48,
+      "sha256": "c034e71ddabb4304d2ad36619a270571958e67f25dea544805172177bbffdcff",
+      "role": "Optional frozen legacy native-action PolicyValue checkpoint"
+    },
+    "dual_zero_bridge": {
+      "file": "bridge.pt",
+      "schema": "spinor-dual-zero-v1",
+      "series": "bridge",
+      "width": 48,
+      "sha256": "4762cdb891fd316d2c03986764fbda89bc0ed977f8506b013c4e5f6bd807d333",
+      "role": "Opt-in from-scratch self-play Dual Zero Bridge expert (reproducible via python -m spinor_simplify.training.zero_train)",
+      "trained_on": "Source-only synthetic Laurent bridge self-play with exact symbolic replay certification (zero reference answers)"
+    },
+    "dual_zero_large": {
+      "file": "large.pt",
+      "schema": "spinor-dual-zero-signed-v2",
+      "series": "large",
+      "width": 48,
+      "sha256": "d007548b912ec68ccf93891e7bea652fdf05b2998562feaa5282c5469a1c93a9",
+      "role": "Opt-in Dual Zero Large signed-support expert for pure multi-move native search",
+      "trained_on": "Source-only synthetic Laurent wide-sum self-play with exact symbolic replay certification (zero reference answers)"
+    },
+    "macro_pole": {
+      "file": "macro_pole.pt",
+      "schema": "macro-pole-edge-transformer-v1",
+      "hidden_dim": 64,
+      "num_heads": 4,
+      "num_layers": 2,
+      "kind_dim": 12,
+      "n_params": 82191,
+      "sha256": "37f4a64d2771e5304e398b16f1df792a474a2f9b238c2860146e03a731baf64c",
+      "role": "Opt-in Macro Pole-Group Policy-Value Network scheduling local pole-group reductions and spurious-pole merges in three-network dynamic routing",
+      "trained_on": "4-level synthetic multi-pole curriculum distillation + self-play (zero physical amplitudes; heldout_physical_generalization=false)"
+    }
+  }
+}

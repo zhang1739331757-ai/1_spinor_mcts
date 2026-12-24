@@ -1,0 +1,12 @@
+# Reference CPU-only PyTorch index recipe for spinor-simplify (Linux/macOS/Windows).
+# Note: this is a convenience index recipe (not a locked lockfile). After installing,
+# run `spinor-simplify doctor` to confirm `torch`, `python_flint`, device, and `all_models_verified: true`.
+# Usage:
+#   python -m pip install -r requirements-cpu.txt
+#   python -m pip install --no-deps .
+--extra-index-url https://download.pytorch.org/whl/cpu
+python-flint>=0.7.0
+torch>=2.0.0
+numpy>=1.24.0
+platformdirs>=4.0,<5
+tomli>=2.0,<3; python_version < "3.11"

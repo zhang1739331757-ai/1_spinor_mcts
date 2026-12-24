@@ -1,0 +1,50 @@
+{
+  "name": "cascade_gnn_default",
+  "description": "Default end-to-end unknown-expression pipeline: unified preprocessing -> gated exact_chart -> PositionModelV4 GNN-MCTS bridge with AlphaZero root exploration and rule-family coverage window.",
+  "total_seconds": 400.0,
+  "verify_after_solve": true,
+  "verify_seconds": 90.0,
+  "preprocess": {
+    "enable_parameter_split": true,
+    "enable_loop_topology": true,
+    "enable_little_group_split": true,
+    "enable_grouped_contraction": true,
+    "enable_local_exact_chart": true,
+    "grouped_max_rounds": 12,
+    "grouped_step_seconds": 28.0,
+    "local_chart_seconds": 15.0
+  },
+  "direct": {
+    "allow_exact_chart": true,
+    "allow_legacy_chart": false,
+    "chart_seconds": 45.0,
+    "leaf_schouten_seconds": 6.0,
+    "leaf_momentum_seconds": 6.0,
+    "leaf_chart_seconds": 3.0
+  },
+  "search": {
+    "enabled": true,
+    "mode": "learned",
+    "policy": "position",
+    "value": "whole_gain",
+    "window": "mixed",
+    "use_coverage_window": true,
+    "max_rounds": 3,
+    "root_visits_per_round": 40,
+    "horizon": 2,
+    "candidate_limit": 64,
+    "tool_calls_per_round": 10,
+    "round_seconds": 100.0,
+    "structural_limit": 12,
+    "seed": 512,
+    "growth_cap": 0.2,
+    "growth_scale": 0.1,
+    "unlock_reward": 2.0,
+    "post_action_grouped_rounds": 2,
+    "post_action_chart_seconds": 15.0,
+    "root_prior_temperature": 1.5,
+    "root_dirichlet_alpha": 0.3,
+    "root_dirichlet_epsilon": 0.25,
+    "consistent_tree_value": true
+  }
+}

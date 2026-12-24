@@ -1,0 +1,41 @@
+{
+  "name": "dual_zero_large_pure_example",
+  "description": "Opt-in Dual Zero Large signed expert for pure multi-move native search (zero direct tools; bundled large.pt)",
+  "total_seconds": 180.0,
+  "verify_after_solve": true,
+  "verify_seconds": 90.0,
+  "device": "cpu",
+  "preprocess": {
+    "enable_grouped_contraction": false,
+    "enable_local_exact_chart": false,
+    "enable_ring_factor": false,
+    "enable_little_group_split": false,
+    "enable_parameter_split": false,
+    "enable_loop_topology": false,
+    "enable_infinity_elimination": false
+  },
+  "direct": {
+    "allow_exact_chart": false,
+    "allow_legacy_chart": false,
+    "allow_pole_groups": false,
+    "allow_generic_closure": false,
+    "allow_mandelstam": false
+  },
+  "search": {
+    "enabled": true,
+    "mode": "learned",
+    "value": "constant",
+    "zero_series": "large",
+    "zero_route": "pure",
+    "zero_batch_width": 48,
+    "max_rounds": 3,
+    "root_visits_per_round": 6,
+    "horizon": 2,
+    "tool_calls_per_round": 0,
+    "round_seconds": 60.0,
+    "candidate_limit": 24,
+    "structural_limit": 0,
+    "seed": 512,
+    "device": "cpu"
+  }
+}

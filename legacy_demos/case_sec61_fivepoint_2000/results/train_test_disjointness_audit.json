@@ -1,0 +1,192 @@
+{
+  "schema": "spinor-train-test-disjointness-audit-v1",
+  "audit_date": "2026-12-21",
+  "models_sha256": {
+    "joint.pt": "c034e71ddabb4304d2ad36619a270571958e67f25dea544805172177bbffdcff",
+    "position_whole.pt": "62e1a13c2dcab3089101a8a9c86b5db6591954e0f415ec32e7eb839eca0012df",
+    "bridge.pt": "4762cdb891fd316d2c03986764fbda89bc0ed977f8506b013c4e5f6bd807d333",
+    "large.pt": "d007548b912ec68ccf93891e7bea652fdf05b2998562feaa5282c5469a1c93a9",
+    "macro_pole.pt": "37f4a64d2771e5304e398b16f1df792a474a2f9b238c2860146e03a731baf64c"
+  },
+  "training_corpora": {
+    "joint.pt": {
+      "source": "algebra-only fresh toy training (width=48, legacy message-passing GNN)",
+      "sha256_verified": true
+    },
+    "bridge.pt": {
+      "episodes": 312,
+      "unique_digests": 2476,
+      "unique_algebra_keys": 270,
+      "source": "from-scratch synthetic self-play (zero_train.py, zero reference answers, zero physical amplitudes)"
+    },
+    "large.pt": {
+      "episodes": 472,
+      "unique_digests": 4088,
+      "unique_algebra_keys": 388,
+      "source": "from-scratch synthetic self-play + signed-support rank refinement (zero reference answers, zero physical amplitudes)"
+    },
+    "position_whole.pt": {
+      "unique_digests": 2107,
+      "source": "6-family synthetic curriculum + self-play (zero physical amplitudes; includes synthetic loop-cut families F4/F5)"
+    },
+    "macro_pole.pt": {
+      "unique_digests": 272,
+      "source": "4-level synthetic multi-pole curriculum (zero physical amplitudes)"
+    }
+  },
+  "suites": {
+    "sec61_constructed_2000": {
+      "n_cases": 2000,
+      "overlaps": {
+        "bridge.pt": {
+          "digest_overlap": 0,
+          "algebra_overlap": 0,
+          "sample": []
+        },
+        "large.pt": {
+          "digest_overlap": 0,
+          "algebra_overlap": 0,
+          "sample": []
+        },
+        "position_whole.pt": {
+          "digest_overlap": 0,
+          "algebra_overlap": 0,
+          "sample": []
+        },
+        "macro_pole.pt": {
+          "digest_overlap": 0,
+          "algebra_overlap": 0,
+          "sample": []
+        }
+      }
+    },
+    "sec62_orbit_excluded_7": {
+      "n_cases": 7,
+      "overlaps": {
+        "bridge.pt": {
+          "digest_overlap": 0,
+          "algebra_overlap": 0,
+          "sample": []
+        },
+        "large.pt": {
+          "digest_overlap": 0,
+          "algebra_overlap": 0,
+          "sample": []
+        },
+        "position_whole.pt": {
+          "digest_overlap": 0,
+          "algebra_overlap": 0,
+          "sample": []
+        },
+        "macro_pole.pt": {
+          "digest_overlap": 0,
+          "algebra_overlap": 0,
+          "sample": []
+        }
+      }
+    },
+    "sec63_advanced_phys_28": {
+      "n_cases": 28,
+      "overlaps": {
+        "bridge.pt": {
+          "digest_overlap": 0,
+          "algebra_overlap": 0,
+          "sample": []
+        },
+        "large.pt": {
+          "digest_overlap": 0,
+          "algebra_overlap": 0,
+          "sample": []
+        },
+        "position_whole.pt": {
+          "digest_overlap": 0,
+          "algebra_overlap": 0,
+          "sample": []
+        },
+        "macro_pole.pt": {
+          "digest_overlap": 0,
+          "algebra_overlap": 0,
+          "sample": []
+        }
+      }
+    },
+    "ext_ym1024": {
+      "n_cases": 1024,
+      "overlaps": {
+        "bridge.pt": {
+          "digest_overlap": 0,
+          "algebra_overlap": 0,
+          "sample": []
+        },
+        "large.pt": {
+          "digest_overlap": 0,
+          "algebra_overlap": 0,
+          "sample": []
+        },
+        "position_whole.pt": {
+          "digest_overlap": 0,
+          "algebra_overlap": 0,
+          "sample": []
+        },
+        "macro_pole.pt": {
+          "digest_overlap": 0,
+          "algebra_overlap": 0,
+          "sample": []
+        }
+      }
+    },
+    "ext_public_30224": {
+      "n_cases": 30224,
+      "overlaps": {
+        "bridge.pt": {
+          "digest_overlap": 0,
+          "algebra_overlap": 0,
+          "sample": []
+        },
+        "large.pt": {
+          "digest_overlap": 0,
+          "algebra_overlap": 0,
+          "sample": []
+        },
+        "position_whole.pt": {
+          "digest_overlap": 0,
+          "algebra_overlap": 0,
+          "sample": []
+        },
+        "macro_pole.pt": {
+          "digest_overlap": 0,
+          "algebra_overlap": 0,
+          "sample": []
+        }
+      }
+    },
+    "ext_sizedepth_21600": {
+      "n_cases": 21600,
+      "overlaps": {
+        "bridge.pt": {
+          "digest_overlap": 0,
+          "algebra_overlap": 0,
+          "sample": []
+        },
+        "large.pt": {
+          "digest_overlap": 0,
+          "algebra_overlap": 0,
+          "sample": []
+        },
+        "position_whole.pt": {
+          "digest_overlap": 0,
+          "algebra_overlap": 0,
+          "sample": []
+        },
+        "macro_pole.pt": {
+          "digest_overlap": 0,
+          "algebra_overlap": 0,
+          "sample": []
+        }
+      }
+    }
+  },
+  "total_checked_test_expressions": 54883,
+  "total_exact_overlaps": 0,
+  "all_disjoint": true
+}

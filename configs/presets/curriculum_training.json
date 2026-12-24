@@ -1,0 +1,30 @@
+{
+  "kind": "training",
+  "name": "curriculum_training",
+  "description": "Two-stage synthetic + forward-certified bridge curriculum generation and PositionModel training preset.",
+  "synthetic": {
+    "seed": 20261130,
+    "levels": [1, 2, 3],
+    "train_per_level": 64,
+    "calibration_per_level": 24,
+    "particle_counts": [5, 6],
+    "include_parameters": false
+  },
+  "bridge": {
+    "seed": 20261130,
+    "candidates_per_state": 8,
+    "per_kind_quota": 2,
+    "structural_limit": 12,
+    "tool_seconds": 0.8,
+    "allow_exact_chart": false
+  },
+  "training": {
+    "model_seed": 20261130,
+    "width": 32,
+    "policy_epochs": 16,
+    "value_epochs": 12,
+    "policy_lr": 0.002,
+    "value_lr": 0.003,
+    "curriculum_level_schedule": true
+  }
+}

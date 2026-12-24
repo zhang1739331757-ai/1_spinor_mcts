@@ -1,0 +1,47 @@
+{
+  "description": "Archived 6-arm, 3-seed historical benchmark record (earlier local-identity solver without spinor-basis reduction; Paper Table 8).",
+  "source_script_in_archive": "old/gnn_benchmark_rerun_20261013/synthetic/scripts/run_synthetic.py",
+  "total_sources": 2000,
+  "composition": {
+    "single_term_targets": 1900,
+    "irreducible_two_term_controls": 100
+  },
+  "methods": [
+    {
+      "method": "Greedy search",
+      "solved_sources": 1300,
+      "successful_runs": "1300/2000",
+      "run_success_rate": "65.00%"
+    },
+    {
+      "method": "Greedy learned ranking",
+      "solved_sources": 1554,
+      "successful_runs": "1554/2000",
+      "run_success_rate": "77.70%"
+    },
+    {
+      "method": "Uniform MCTS",
+      "solved_sources": 1359,
+      "successful_runs": "4077/6000",
+      "run_success_rate": "67.95%"
+    },
+    {
+      "method": "Policy-only MCTS",
+      "solved_sources": 1588,
+      "successful_runs": "4764/6000",
+      "run_success_rate": "79.40%"
+    },
+    {
+      "method": "Earlier policy-value MCTS",
+      "solved_sources": 1600,
+      "successful_runs": "4800/6000",
+      "run_success_rate": "80.00%"
+    },
+    {
+      "method": "Selected policy-value MCTS",
+      "solved_sources": 1593,
+      "successful_runs": "4779/6000",
+      "run_success_rate": "79.65%"
+    }
+  ]
+}

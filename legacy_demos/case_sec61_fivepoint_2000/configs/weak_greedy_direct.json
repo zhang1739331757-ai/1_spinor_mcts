@@ -1,0 +1,27 @@
+{
+  "name": "weak_greedy_direct",
+  "description": "Controlled weak-direct baseline (local grouped contractions only; spinor-basis reduction and MCTS disabled) for search-isolation benchmarks and pedagogical demonstrations.",
+  "total_seconds": 30.0,
+  "verify_after_solve": true,
+  "verify_seconds": 30.0,
+  "device": "cpu",
+  "preprocess": {
+    "enable_grouped_contraction": true,
+    "enable_local_exact_chart": false,
+    "enable_ring_factor": false,
+    "enable_little_group_split": false,
+    "enable_parameter_split": false,
+    "enable_loop_topology": false,
+    "enable_infinity_elimination": false
+  },
+  "direct": {
+    "allow_exact_chart": false,
+    "allow_legacy_chart": false,
+    "allow_pole_groups": false,
+    "allow_generic_closure": false,
+    "allow_mandelstam": false
+  },
+  "search": {
+    "enabled": false
+  }
+}

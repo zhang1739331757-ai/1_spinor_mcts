@@ -1,0 +1,12 @@
+# Reference NVIDIA CUDA 12.1 PyTorch index recipe for spinor-simplify (Linux/Windows).
+# Adjust the cu121 index URL if your driver uses another CUDA runtime (e.g., cu124).
+# After installing, run `spinor-simplify doctor` to confirm `cuda_available` and `all_models_verified: true`.
+# Usage:
+#   python -m pip install -r requirements-cuda.txt
+#   python -m pip install --no-deps .
+--extra-index-url https://download.pytorch.org/whl/cu121
+python-flint>=0.7.0
+torch>=2.0.0
+numpy>=1.24.0
+platformdirs>=4.0,<5
+tomli>=2.0,<3; python_version < "3.11"

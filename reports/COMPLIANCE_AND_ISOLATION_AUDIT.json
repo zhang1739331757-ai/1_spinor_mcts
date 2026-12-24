@@ -1,0 +1,388 @@
+{
+  "all_checks_passed": true,
+  "empty_core_test_suites": [],
+  "empty_training_pools": [],
+  "non_empty_core_test_suites": true,
+  "non_empty_training_pools": true,
+  "preprocessing_and_known_cut_isolation": {
+    "blind_imports_of_list_cut": [],
+    "blind_imports_of_spinor_known_cut": [],
+    "blind_python_files_scanned": 77,
+    "explicit_cli_historical_subcommand_import": [
+      "src/spinor_simplify/cli.py:459:spinor_simplify.preprocess.list_cut"
+    ],
+    "preset_references_to_known_cut": [],
+    "strict_isolation_pass": true
+  },
+  "repo_version": "2.0.6",
+  "schema": "spinor-compliance-and-isolation-audit-v2",
+  "test_suites_counts": {
+    "advanced_28_physical_and_czm": 28,
+    "macro_pole_64_test": 64,
+    "repo_bundled_15_examples": 15,
+    "sec42_e100": 1,
+    "sec61_constructed_2000": 2000,
+    "sec62_orbit7_5g_mhv": 0
+  },
+  "total_exact_digest_overlaps": 0,
+  "train_test_overlap_matrix": {
+    "net1_v4_bridge_position_whole": {
+      "advanced_28_physical_and_czm": {
+        "overlap_count": 0,
+        "overlaps": [],
+        "test_count": 28
+      },
+      "macro_pole_64_test": {
+        "overlap_count": 0,
+        "overlaps": [],
+        "test_count": 64
+      },
+      "repo_bundled_15_examples": {
+        "overlap_count": 0,
+        "overlaps": [],
+        "test_count": 15
+      },
+      "sec42_e100": {
+        "overlap_count": 0,
+        "overlaps": [],
+        "test_count": 1
+      },
+      "sec61_constructed_2000": {
+        "overlap_count": 0,
+        "overlaps": [],
+        "test_count": 2000
+      },
+      "sec62_orbit7_5g_mhv": {
+        "overlap_count": 0,
+        "overlaps": [],
+        "test_count": 0
+      }
+    },
+    "net1_v4_tree_only_retrain": {
+      "advanced_28_physical_and_czm": {
+        "overlap_count": 0,
+        "overlaps": [],
+        "test_count": 28
+      },
+      "macro_pole_64_test": {
+        "overlap_count": 0,
+        "overlaps": [],
+        "test_count": 64
+      },
+      "repo_bundled_15_examples": {
+        "overlap_count": 0,
+        "overlaps": [],
+        "test_count": 15
+      },
+      "sec42_e100": {
+        "overlap_count": 0,
+        "overlaps": [],
+        "test_count": 1
+      },
+      "sec61_constructed_2000": {
+        "overlap_count": 0,
+        "overlaps": [],
+        "test_count": 2000
+      },
+      "sec62_orbit7_5g_mhv": {
+        "overlap_count": 0,
+        "overlaps": [],
+        "test_count": 0
+      }
+    },
+    "net2_dual_zero_bridge_and_large": {
+      "advanced_28_physical_and_czm": {
+        "overlap_count": 0,
+        "overlaps": [],
+        "test_count": 28
+      },
+      "macro_pole_64_test": {
+        "overlap_count": 0,
+        "overlaps": [],
+        "test_count": 64
+      },
+      "repo_bundled_15_examples": {
+        "overlap_count": 0,
+        "overlaps": [],
+        "test_count": 15
+      },
+      "sec42_e100": {
+        "overlap_count": 0,
+        "overlaps": [],
+        "test_count": 1
+      },
+      "sec61_constructed_2000": {
+        "overlap_count": 0,
+        "overlaps": [],
+        "test_count": 2000
+      },
+      "sec62_orbit7_5g_mhv": {
+        "overlap_count": 0,
+        "overlaps": [],
+        "test_count": 0
+      }
+    },
+    "net3_macro_pole_policy_value": {
+      "advanced_28_physical_and_czm": {
+        "overlap_count": 0,
+        "overlaps": [],
+        "test_count": 28
+      },
+      "macro_pole_64_test": {
+        "overlap_count": 0,
+        "overlaps": [],
+        "test_count": 64
+      },
+      "repo_bundled_15_examples": {
+        "overlap_count": 0,
+        "overlaps": [],
+        "test_count": 15
+      },
+      "sec42_e100": {
+        "overlap_count": 0,
+        "overlaps": [],
+        "test_count": 1
+      },
+      "sec61_constructed_2000": {
+        "overlap_count": 0,
+        "overlaps": [],
+        "test_count": 2000
+      },
+      "sec62_orbit7_5g_mhv": {
+        "overlap_count": 0,
+        "overlaps": [],
+        "test_count": 0
+      }
+    }
+  },
+  "training_digest_source_mode": "live_external_runs",
+  "training_pools": {
+    "net1_v4_bridge_position_whole": {
+      "checkpoint": "position_whole.pt",
+      "contains_physical_feyncalc_or_czm": false,
+      "contains_synthetic_loop_cut_families": true,
+      "digests_sha256": "b3db7710fa8954d61ae895af0f7e351ce9de568484882a199959041f2e65f223",
+      "files_scanned": [
+        "cal_bridge_v4.pt",
+        "selfplay_v4_gen1.pt",
+        "selfplay_v4_gen2.pt",
+        "selfplay_v4_gen3.pt",
+        "train_bridge_v4.pt",
+        "arena_suite_12.json"
+      ],
+      "loop_cut_families": [
+        "F4_2vtx_3vtx_loop_cut",
+        "F5_3vtx_4vtx_3loop_cut"
+      ],
+      "source_label": "external:20261201_gnn_mcts_speedup/data_v4",
+      "unique_digests": 2119
+    },
+    "net1_v4_tree_only_retrain": {
+      "checkpoint": "tree_only_v4_retrain",
+      "contains_physical_feyncalc_or_czm": false,
+      "contains_synthetic_loop_cut_families": false,
+      "digests_sha256": "7b601b4b89a551f708b0f3526b64916b95486a21a213874d916996e1ef98bbe4",
+      "files_scanned": [
+        "cal_bridge_v4.pt",
+        "train_bridge_v4.pt",
+        "arena_suite_12.json"
+      ],
+      "source_label": "external:20261202_spinor_release_v2/v2_0_4/tree_only_v4_retrain/data",
+      "unique_digests": 1212
+    },
+    "net2_dual_zero_bridge_and_large": {
+      "checkpoint": "bridge.pt & large.pt",
+      "contains_physical_feyncalc_or_czm": false,
+      "contains_synthetic_loop_cut_families": false,
+      "digests_sha256": "d632134fd0604b36cdfac047f02a9748f080b066659209611db6b2e493cd03c9",
+      "files_scanned": [
+        "calibration/bridge-fit.jsonl.gz",
+        "calibration/large-fit.jsonl.gz",
+        "models/bridge-gate1.jsonl.gz",
+        "models/bridge-gate2.jsonl.gz",
+        "models/bridge-self1.jsonl.gz",
+        "models/bridge-self2.jsonl.gz",
+        "models/large-gate1.jsonl.gz",
+        "models/large-gate2.jsonl.gz",
+        "models/large-self1.jsonl.gz",
+        "models/large-self2.jsonl.gz",
+        "round2/champions/bridge-gate1.jsonl.gz",
+        "round2/champions/bridge-gate2.jsonl.gz",
+        "round2/champions/bridge-self1.jsonl.gz",
+        "round2/champions/bridge-self2.jsonl.gz",
+        "round2/champions/large-gate1.jsonl.gz",
+        "round2/champions/large-gate2.jsonl.gz",
+        "round2/champions/large-self1.jsonl.gz",
+        "round2/champions/large-self2.jsonl.gz",
+        "round2/models/bridge-gate1.jsonl.gz",
+        "round2/models/bridge-gate2.jsonl.gz",
+        "round2/models/bridge-self1.jsonl.gz",
+        "round2/models/bridge-self2.jsonl.gz",
+        "round2/models/large-gate1.jsonl.gz",
+        "round2/models/large-gate2.jsonl.gz",
+        "round2/models/large-self1.jsonl.gz",
+        "round2/models/large-self2.jsonl.gz",
+        "round2/rank/large-rank_gate.jsonl.gz",
+        "round2/rank/preferences.jsonl.gz",
+        "round3/credit/models/large-gate1.jsonl.gz",
+        "round3/credit/models/large-gate2.jsonl.gz",
+        "round3/credit/models/large-self1.jsonl.gz",
+        "round3/credit/models/large-self2.jsonl.gz",
+        "round3/dense/models/large-gate1.jsonl.gz",
+        "round3/dense/models/large-gate2.jsonl.gz",
+        "round3/dense/models/large-self1.jsonl.gz",
+        "round3/dense/models/large-self2.jsonl.gz",
+        "round3/models/bridge-gate1.jsonl.gz",
+        "round3/models/bridge-gate2.jsonl.gz",
+        "round3/models/bridge-self1.jsonl.gz",
+        "round3/models/bridge-self2.jsonl.gz",
+        "round3/models/large-gate1.jsonl.gz",
+        "round3/models/large-gate2.jsonl.gz",
+        "round3/models/large-self1.jsonl.gz",
+        "round3/models/large-self2.jsonl.gz",
+        "round4/bridge/bridge-calibration.jsonl.gz",
+        "round4/bridge/bridge-challenge1.jsonl.gz",
+        "round4/bridge/bridge-challenge2.jsonl.gz",
+        "round4/bridge/bridge-challenge3.jsonl.gz",
+        "round4/bridge/bridge-gate1.jsonl.gz",
+        "round4/bridge/bridge-gate2.jsonl.gz",
+        "round4/bridge/bridge-gate3.jsonl.gz",
+        "round4/bridge/bridge-self1.jsonl.gz",
+        "round4/bridge/bridge-self2.jsonl.gz",
+        "round4/bridge/bridge-self3.jsonl.gz",
+        "round4/large/large-calibration.jsonl.gz",
+        "round4/large/large-challenge1.jsonl.gz",
+        "round4/large/large-challenge2.jsonl.gz",
+        "round4/large/large-challenge3.jsonl.gz",
+        "round4/large/large-gate1.jsonl.gz",
+        "round4/large/large-gate2.jsonl.gz",
+        "round4/large/large-gate3.jsonl.gz",
+        "round4/large/large-self1.jsonl.gz",
+        "round4/large/large-self2.jsonl.gz",
+        "round4/large/large-self3.jsonl.gz",
+        "round5/bridge/bridge-incumbent1.jsonl.gz",
+        "round5/bridge/bridge-incumbent2.jsonl.gz",
+        "round5/bridge/bridge-incumbent3.jsonl.gz",
+        "round5/bridge/bridge-incumbent4.jsonl.gz",
+        "round5/bridge/bridge-off1.jsonl.gz",
+        "round5/bridge/bridge-off2.jsonl.gz",
+        "round5/bridge/bridge-off3.jsonl.gz",
+        "round5/bridge/bridge-off4.jsonl.gz",
+        "round5/bridge/bridge-self1.jsonl.gz",
+        "round5/bridge/bridge-self2.jsonl.gz",
+        "round5/bridge/bridge-self3.jsonl.gz",
+        "round5/bridge/bridge-self4.jsonl.gz",
+        "round5/bridge/bridge-value1.jsonl.gz",
+        "round5/bridge/bridge-value2.jsonl.gz",
+        "round5/bridge/bridge-value3.jsonl.gz",
+        "round5/bridge/bridge-value4.jsonl.gz",
+        "round5/large/large-incumbent1.jsonl.gz",
+        "round5/large/large-incumbent2.jsonl.gz",
+        "round5/large/large-incumbent3.jsonl.gz",
+        "round5/large/large-incumbent4.jsonl.gz",
+        "round5/large/large-off1.jsonl.gz",
+        "round5/large/large-off2.jsonl.gz",
+        "round5/large/large-off3.jsonl.gz",
+        "round5/large/large-off4.jsonl.gz",
+        "round5/large/large-self1.jsonl.gz",
+        "round5/large/large-self2.jsonl.gz",
+        "round5/large/large-self3.jsonl.gz",
+        "round5/large/large-self4.jsonl.gz",
+        "round5/large/large-value1.jsonl.gz",
+        "round5/large/large-value2.jsonl.gz",
+        "round5/large/large-value3.jsonl.gz",
+        "round5/large/large-value4.jsonl.gz",
+        "round5/refine_bridge/bridge-incumbent1.jsonl.gz",
+        "round5/refine_bridge/bridge-incumbent2.jsonl.gz",
+        "round5/refine_bridge/bridge-off1.jsonl.gz",
+        "round5/refine_bridge/bridge-off2.jsonl.gz",
+        "round5/refine_bridge/bridge-self1.jsonl.gz",
+        "round5/refine_bridge/bridge-self2.jsonl.gz",
+        "round5/refine_bridge/bridge-value1.jsonl.gz",
+        "round5/refine_bridge/bridge-value2.jsonl.gz",
+        "round5/refine_large/large-incumbent1.jsonl.gz",
+        "round5/refine_large/large-incumbent2.jsonl.gz",
+        "round5/refine_large/large-off1.jsonl.gz",
+        "round5/refine_large/large-off2.jsonl.gz",
+        "round5/refine_large/large-self1.jsonl.gz",
+        "round5/refine_large/large-self2.jsonl.gz",
+        "round5/refine_large/large-value1.jsonl.gz",
+        "round5/refine_large/large-value2.jsonl.gz",
+        "round5/smoke_bridge/bridge-incumbent1.jsonl.gz",
+        "round5/smoke_bridge/bridge-off1.jsonl.gz",
+        "round5/smoke_bridge/bridge-self1.jsonl.gz",
+        "round5/smoke_bridge/bridge-value1.jsonl.gz",
+        "round5/smoke_large/large-incumbent1.jsonl.gz",
+        "round5/smoke_large/large-off1.jsonl.gz",
+        "round5/smoke_large/large-self1.jsonl.gz",
+        "round5/smoke_large/large-value1.jsonl.gz",
+        "round6/bridge/bridge-incumbent1.jsonl.gz",
+        "round6/bridge/bridge-incumbent2.jsonl.gz",
+        "round6/bridge/bridge-incumbent3.jsonl.gz",
+        "round6/bridge/bridge-incumbent4.jsonl.gz",
+        "round6/bridge/bridge-off1.jsonl.gz",
+        "round6/bridge/bridge-off2.jsonl.gz",
+        "round6/bridge/bridge-off3.jsonl.gz",
+        "round6/bridge/bridge-off4.jsonl.gz",
+        "round6/bridge/bridge-self1.jsonl.gz",
+        "round6/bridge/bridge-self2.jsonl.gz",
+        "round6/bridge/bridge-self3.jsonl.gz",
+        "round6/bridge/bridge-self4.jsonl.gz",
+        "round6/bridge/bridge-value1.jsonl.gz",
+        "round6/bridge/bridge-value2.jsonl.gz",
+        "round6/bridge/bridge-value3.jsonl.gz",
+        "round6/bridge/bridge-value4.jsonl.gz",
+        "round6/large/large-incumbent1.jsonl.gz",
+        "round6/large/large-incumbent2.jsonl.gz",
+        "round6/large/large-incumbent3.jsonl.gz",
+        "round6/large/large-incumbent4.jsonl.gz",
+        "round6/large/large-off1.jsonl.gz",
+        "round6/large/large-off2.jsonl.gz",
+        "round6/large/large-off3.jsonl.gz",
+        "round6/large/large-off4.jsonl.gz",
+        "round6/large/large-self1.jsonl.gz",
+        "round6/large/large-self2.jsonl.gz",
+        "round6/large/large-self3.jsonl.gz",
+        "round6/large/large-self4.jsonl.gz",
+        "round6/large/large-value1.jsonl.gz",
+        "round6/large/large-value2.jsonl.gz",
+        "round6/large/large-value3.jsonl.gz",
+        "round6/large/large-value4.jsonl.gz",
+        "round6/smoke_bridge/bridge-incumbent1.jsonl.gz",
+        "round6/smoke_bridge/bridge-off1.jsonl.gz",
+        "round6/smoke_bridge/bridge-self1.jsonl.gz",
+        "round6/smoke_bridge/bridge-value1.jsonl.gz",
+        "round6/smoke_large/large-incumbent1.jsonl.gz",
+        "round6/smoke_large/large-off1.jsonl.gz",
+        "round6/smoke_large/large-self1.jsonl.gz",
+        "round6/smoke_large/large-value1.jsonl.gz",
+        "round7/training/bridge-incumbent1.jsonl.gz",
+        "round7/training/bridge-incumbent2.jsonl.gz",
+        "round7/training/bridge-off1.jsonl.gz",
+        "round7/training/bridge-off2.jsonl.gz",
+        "round7/training/bridge-self1.jsonl.gz",
+        "round7/training/bridge-self2.jsonl.gz",
+        "round7/training/bridge-value1.jsonl.gz",
+        "round7/training/bridge-value2.jsonl.gz",
+        "round7/training_smoke/bridge-incumbent1.jsonl.gz",
+        "round7/training_smoke/bridge-off1.jsonl.gz",
+        "round7/training_smoke/bridge-self1.jsonl.gz",
+        "round7/training_smoke/bridge-value1.jsonl.gz"
+      ],
+      "source_label": "external:20261214_dual_zero/outputs",
+      "unique_digests": 50854
+    },
+    "net3_macro_pole_policy_value": {
+      "checkpoint": "macro_pole.pt",
+      "contains_physical_feyncalc_or_czm": false,
+      "contains_synthetic_loop_cut_families": false,
+      "digests_sha256": "cc6bbbaec45c082bf32ae1dd61684a871c5128530ca1496578d7dc0151975c18",
+      "files_scanned": [
+        "train.jsonl",
+        "val.jsonl"
+      ],
+      "source_label": "external:20261220_macro_pole_curriculum/outputs/dataset_v1",
+      "unique_digests": 208
+    }
+  }
+}

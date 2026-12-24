@@ -1,0 +1,45 @@
+cff-version: 1.2.0
+message: "If you use this software in your research, please cite the accompanying manuscript and this software release."
+title: "spinor-simplify: Target-Blind Spinor-Helicity Simplification with Source-Derived Preprocessing, Exact FLINT Algebra, and GNN-MCTS Bridging"
+type: software
+version: "2.0.6"
+date-released: "2026-12-24"
+authors:
+  - family-names: "Heinrich"
+    given-names: "Gudrun"
+    orcid: "https://orcid.org/0000-0002-0834-3011"
+    affiliation: "Institute for Theoretical Physics, KIT"
+  - family-names: "Xu"
+    given-names: "Yingxuan"
+    orcid: "https://orcid.org/0000-0001-6135-8864"
+    affiliation: "Institute for Theoretical Physics, KIT"
+  - family-names: "Zhang"
+    given-names: "Chenyang"
+    orcid: "https://orcid.org/0009-0002-6087-1679"
+    affiliation: "Institute for Theoretical Physics, KIT"
+repository-code: "https://github.com/zhang1739331757-ai/1_spinor_mcts"
+license: "MIT"
+preferred-citation:
+  type: article
+  title: "Machine-learning-guided simplification of spinor-helicity expressions"
+  authors:
+    - family-names: "Heinrich"
+      given-names: "Gudrun"
+      orcid: "https://orcid.org/0000-0002-0834-3011"
+      affiliation: "Institute for Theoretical Physics, KIT"
+    - family-names: "Xu"
+      given-names: "Yingxuan"
+      orcid: "https://orcid.org/0000-0001-6135-8864"
+      affiliation: "Institute for Theoretical Physics, KIT"
+    - family-names: "Zhang"
+      given-names: "Chenyang"
+      orcid: "https://orcid.org/0009-0002-6087-1679"
+      affiliation: "Institute for Theoretical Physics, KIT"
+  year: 2026
+  journal: "SciPost Physics Codebases"
+  url: "https://arxiv.org/abs/2612.37832"
+  identifiers:
+    - type: other
+      value: "arXiv:2612.37832"
+      description: "arXiv preprint (hep-ph; cross-list hep-th)"
+  notes: "arXiv:2612.37832 [hep-ph]; preprints KA-TP-50-2026, P3H-26-114."

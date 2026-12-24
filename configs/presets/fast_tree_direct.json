@@ -1,0 +1,29 @@
+{
+  "name": "fast_tree_direct",
+  "description": "Fast target-blind tree simplification: grouped Schouten/momentum contractions + FLINT two-basis exact_chart (0 GNN forwards).",
+  "total_seconds": 120.0,
+  "verify_after_solve": true,
+  "verify_seconds": 90.0,
+  "preprocess": {
+    "enable_parameter_split": true,
+    "enable_loop_topology": true,
+    "enable_little_group_split": true,
+    "enable_grouped_contraction": true,
+    "enable_local_exact_chart": true,
+    "grouped_max_rounds": 12,
+    "grouped_step_seconds": 28.0,
+    "local_chart_seconds": 15.0
+  },
+  "direct": {
+    "allow_exact_chart": true,
+    "allow_legacy_chart": false,
+    "chart_seconds": 45.0,
+    "leaf_schouten_seconds": 6.0,
+    "leaf_momentum_seconds": 6.0,
+    "leaf_chart_seconds": 3.0
+  },
+  "search": {
+    "enabled": false,
+    "mode": "learned"
+  }
+}

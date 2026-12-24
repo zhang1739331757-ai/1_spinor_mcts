@@ -1,0 +1,261 @@
+{
+  "total_cases": 2000,
+  "wall_seconds": 68.39,
+  "arms": {
+    "weak_direct": {
+      "nontrivial_1900_to_1": 1399,
+      "hard_300_to_1": 199,
+      "controls_100_at_2": 100,
+      "all_2000_matched_ref_terms": 1499,
+      "all_2000_verified": 2000,
+      "mean_s_2000": 0.004,
+      "total_gnn_2000": 0,
+      "by_class": {
+        "standard": {
+          "n": 1200,
+          "solved_to_1": 1200,
+          "matched_ref_terms": 1200,
+          "verified": 1200,
+          "mean_s": 0.0038,
+          "total_gnn": 0
+        },
+        "hard": {
+          "n": 300,
+          "solved_to_1": 199,
+          "matched_ref_terms": 199,
+          "verified": 300,
+          "mean_s": 0.0068,
+          "total_gnn": 0
+        },
+        "negative_failure": {
+          "n": 400,
+          "solved_to_1": 0,
+          "matched_ref_terms": 0,
+          "verified": 400,
+          "mean_s": 0.0031,
+          "total_gnn": 0
+        },
+        "negative_draw": {
+          "n": 80,
+          "solved_to_1": 0,
+          "matched_ref_terms": 80,
+          "verified": 80,
+          "mean_s": 0.0028,
+          "total_gnn": 0
+        },
+        "negative_censored": {
+          "n": 20,
+          "solved_to_1": 0,
+          "matched_ref_terms": 20,
+          "verified": 20,
+          "mean_s": 0.0028,
+          "total_gnn": 0
+        }
+      }
+    },
+    "uniform_mcts": {
+      "nontrivial_1900_to_1": 1405,
+      "hard_300_to_1": 205,
+      "controls_100_at_2": 100,
+      "all_2000_matched_ref_terms": 1505,
+      "all_2000_verified": 2000,
+      "mean_s_2000": 0.1232,
+      "total_gnn_2000": 0,
+      "by_class": {
+        "standard": {
+          "n": 1200,
+          "solved_to_1": 1200,
+          "matched_ref_terms": 1200,
+          "verified": 1200,
+          "mean_s": 0.0032,
+          "total_gnn": 0
+        },
+        "hard": {
+          "n": 300,
+          "solved_to_1": 205,
+          "matched_ref_terms": 205,
+          "verified": 300,
+          "mean_s": 0.1179,
+          "total_gnn": 0
+        },
+        "negative_failure": {
+          "n": 400,
+          "solved_to_1": 0,
+          "matched_ref_terms": 0,
+          "verified": 400,
+          "mean_s": 0.4969,
+          "total_gnn": 0
+        },
+        "negative_draw": {
+          "n": 80,
+          "solved_to_1": 0,
+          "matched_ref_terms": 80,
+          "verified": 80,
+          "mean_s": 0.0814,
+          "total_gnn": 0
+        },
+        "negative_censored": {
+          "n": 20,
+          "solved_to_1": 0,
+          "matched_ref_terms": 20,
+          "verified": 20,
+          "mean_s": 0.0916,
+          "total_gnn": 0
+        }
+      }
+    },
+    "v4_mcts": {
+      "nontrivial_1900_to_1": 1438,
+      "hard_300_to_1": 238,
+      "controls_100_at_2": 100,
+      "all_2000_matched_ref_terms": 1538,
+      "all_2000_verified": 2000,
+      "mean_s_2000": 0.0841,
+      "total_gnn_2000": 5681,
+      "by_class": {
+        "standard": {
+          "n": 1200,
+          "solved_to_1": 1200,
+          "matched_ref_terms": 1200,
+          "verified": 1200,
+          "mean_s": 0.0032,
+          "total_gnn": 0
+        },
+        "hard": {
+          "n": 300,
+          "solved_to_1": 238,
+          "matched_ref_terms": 238,
+          "verified": 300,
+          "mean_s": 0.1047,
+          "total_gnn": 795
+        },
+        "negative_failure": {
+          "n": 400,
+          "solved_to_1": 0,
+          "matched_ref_terms": 0,
+          "verified": 400,
+          "mean_s": 0.2984,
+          "total_gnn": 4086
+        },
+        "negative_draw": {
+          "n": 80,
+          "solved_to_1": 0,
+          "matched_ref_terms": 80,
+          "verified": 80,
+          "mean_s": 0.1327,
+          "total_gnn": 640
+        },
+        "negative_censored": {
+          "n": 20,
+          "solved_to_1": 0,
+          "matched_ref_terms": 20,
+          "verified": 20,
+          "mean_s": 0.1522,
+          "total_gnn": 160
+        }
+      }
+    },
+    "selfplay_mcts": {
+      "nontrivial_1900_to_1": 1475,
+      "hard_300_to_1": 275,
+      "controls_100_at_2": 100,
+      "all_2000_matched_ref_terms": 1575,
+      "all_2000_verified": 2000,
+      "mean_s_2000": 0.0546,
+      "total_gnn_2000": 4449,
+      "by_class": {
+        "standard": {
+          "n": 1200,
+          "solved_to_1": 1200,
+          "matched_ref_terms": 1200,
+          "verified": 1200,
+          "mean_s": 0.0033,
+          "total_gnn": 0
+        },
+        "hard": {
+          "n": 300,
+          "solved_to_1": 275,
+          "matched_ref_terms": 275,
+          "verified": 300,
+          "mean_s": 0.0749,
+          "total_gnn": 873
+        },
+        "negative_failure": {
+          "n": 400,
+          "solved_to_1": 0,
+          "matched_ref_terms": 0,
+          "verified": 400,
+          "mean_s": 0.1879,
+          "total_gnn": 3376
+        },
+        "negative_draw": {
+          "n": 80,
+          "solved_to_1": 0,
+          "matched_ref_terms": 80,
+          "verified": 80,
+          "mean_s": 0.0771,
+          "total_gnn": 160
+        },
+        "negative_censored": {
+          "n": 20,
+          "solved_to_1": 0,
+          "matched_ref_terms": 20,
+          "verified": 20,
+          "mean_s": 0.0687,
+          "total_gnn": 40
+        }
+      }
+    },
+    "full_pipeline": {
+      "nontrivial_1900_to_1": 1900,
+      "hard_300_to_1": 300,
+      "controls_100_at_2": 100,
+      "all_2000_matched_ref_terms": 2000,
+      "all_2000_verified": 2000,
+      "mean_s_2000": 0.007,
+      "total_gnn_2000": 0,
+      "by_class": {
+        "standard": {
+          "n": 1200,
+          "solved_to_1": 1200,
+          "matched_ref_terms": 1200,
+          "verified": 1200,
+          "mean_s": 0.0033,
+          "total_gnn": 0
+        },
+        "hard": {
+          "n": 300,
+          "solved_to_1": 300,
+          "matched_ref_terms": 300,
+          "verified": 300,
+          "mean_s": 0.0081,
+          "total_gnn": 0
+        },
+        "negative_failure": {
+          "n": 400,
+          "solved_to_1": 400,
+          "matched_ref_terms": 400,
+          "verified": 400,
+          "mean_s": 0.0136,
+          "total_gnn": 0
+        },
+        "negative_draw": {
+          "n": 80,
+          "solved_to_1": 0,
+          "matched_ref_terms": 80,
+          "verified": 80,
+          "mean_s": 0.0219,
+          "total_gnn": 0
+        },
+        "negative_censored": {
+          "n": 20,
+          "solved_to_1": 0,
+          "matched_ref_terms": 20,
+          "verified": 20,
+          "mean_s": 0.022,
+          "total_gnn": 0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,9 @@
+include LICENSE README.md CITATION.cff THIRD_PARTY_NOTICES.md requirements.txt requirements-cpu.txt requirements-cuda.txt
+include tests/conftest.py
+recursive-include tests *.py *.json
+recursive-include examples *.md *.py *.json *.json.gz
+recursive-include legacy_demos *.md *.py *.json *.jsonl.gz *.csv
+recursive-include specialized_preprocess *.md *.py *.toml *.json.gz
+recursive-include configs *.md *.json *.sha256
+recursive-include reports *.json *.json.gz
+recursive-include scripts *.sh *.py

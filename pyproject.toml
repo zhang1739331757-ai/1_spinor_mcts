@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=77.0.3", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spinor-simplify"
+version = "2.0.6"
+description = "Target-blind spinor-helicity simplification uniting fast algebraic engines, exact FLINT chart & infinity closure, and PositionModelV4 GNN-MCTS bridging."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [
+    { name = "Gudrun Heinrich" },
+    { name = "Yingxuan Xu" },
+    { name = "Chenyang Zhang" },
+]
+dependencies = [
+    "python-flint>=0.7.0",
+    "torch>=2.0.0",
+    "numpy>=1.24.0",
+    "platformdirs>=4.0,<5",
+    "tomli>=2.0,<3; python_version < '3.11'",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "build>=1.0"]
+list-cut = ["sympy>=1.12"]
+
+[project.scripts]
+spinor-simplify = "spinor_simplify.cli:main"
+
+[tool.setuptools]
+include-package-data = true
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["spinor_simplify*", "spinor_mcts*", "spinor_egraph_mcts*"]
+
+[tool.setuptools.package-data]
+spinor_simplify = [
+    "assets/presets/*.json",
+    "assets/models/*.json",
+    "assets/models/*.pt",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

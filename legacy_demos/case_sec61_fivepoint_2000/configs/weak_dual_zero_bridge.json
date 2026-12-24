@@ -1,0 +1,40 @@
+{
+  "name": "weak_dual_zero_bridge",
+  "description": "Controlled weak-direct baseline + bundled self-play Dual Zero Bridge MCTS (bridge.pt).",
+  "total_seconds": 30.0,
+  "verify_after_solve": true,
+  "verify_seconds": 30.0,
+  "device": "cpu",
+  "preprocess": {
+    "enable_grouped_contraction": true,
+    "enable_local_exact_chart": false,
+    "enable_ring_factor": false,
+    "enable_little_group_split": false,
+    "enable_parameter_split": false,
+    "enable_loop_topology": false,
+    "enable_infinity_elimination": false
+  },
+  "direct": {
+    "allow_exact_chart": false,
+    "allow_legacy_chart": false,
+    "allow_pole_groups": false,
+    "allow_generic_closure": false,
+    "allow_mandelstam": false
+  },
+  "search": {
+    "enabled": true,
+    "mode": "learned",
+    "value": "constant",
+    "zero_series": "bridge",
+    "zero_route": "cascade",
+    "max_rounds": 2,
+    "root_visits_per_round": 12,
+    "horizon": 2,
+    "tool_calls_per_round": 8,
+    "candidate_limit": 24,
+    "structural_limit": 4,
+    "round_seconds": 5.0,
+    "seed": 512,
+    "device": "cpu"
+  }
+}

@@ -1,0 +1,606 @@
+{
+  "schema": "paper-forward-input-v1",
+  "source_dag": {
+    "labels": [
+      "l1",
+      "l2",
+      "l3",
+      "l4",
+      "l5",
+      "p1",
+      "p2",
+      "p3",
+      "p4",
+      "p5"
+    ],
+    "nodes": [
+      {
+        "name": "x1[1]",
+        "type": "parameter"
+      },
+      {
+        "kind": "a",
+        "labels": [
+          "l1",
+          "l2"
+        ],
+        "type": "bracket"
+      },
+      {
+        "kind": "a",
+        "labels": [
+          "p1",
+          "p2"
+        ],
+        "type": "bracket"
+      },
+      {
+        "children": [
+          1,
+          2
+        ],
+        "type": "multiply"
+      },
+      {
+        "kind": "a",
+        "labels": [
+          "l1",
+          "p1"
+        ],
+        "type": "bracket"
+      },
+      {
+        "kind": "a",
+        "labels": [
+          "l2",
+          "p2"
+        ],
+        "type": "bracket"
+      },
+      {
+        "denominator": "1",
+        "numerator": "-1",
+        "type": "rational"
+      },
+      {
+        "children": [
+          4,
+          5,
+          6
+        ],
+        "type": "multiply"
+      },
+      {
+        "kind": "a",
+        "labels": [
+          "l1",
+          "p2"
+        ],
+        "type": "bracket"
+      },
+      {
+        "kind": "a",
+        "labels": [
+          "l2",
+          "p1"
+        ],
+        "type": "bracket"
+      },
+      {
+        "children": [
+          8,
+          9
+        ],
+        "type": "multiply"
+      },
+      {
+        "base": 1,
+        "exponent": 2,
+        "type": "power"
+      },
+      {
+        "children": [
+          2,
+          9
+        ],
+        "type": "multiply"
+      },
+      {
+        "base": 12,
+        "exponent": -1,
+        "type": "power"
+      },
+      {
+        "children": [
+          11,
+          13
+        ],
+        "type": "multiply"
+      },
+      {
+        "children": [
+          3,
+          7,
+          10,
+          14
+        ],
+        "type": "add"
+      },
+      {
+        "kind": "a",
+        "labels": [
+          "l3",
+          "l4"
+        ],
+        "type": "bracket"
+      },
+      {
+        "kind": "a",
+        "labels": [
+          "p4",
+          "p5"
+        ],
+        "type": "bracket"
+      },
+      {
+        "base": 17,
+        "exponent": -1,
+        "type": "power"
+      },
+      {
+        "children": [
+          0,
+          15,
+          16,
+          18
+        ],
+        "type": "multiply"
+      },
+      {
+        "name": "x1[2]",
+        "type": "parameter"
+      },
+      {
+        "children": [
+          16,
+          17
+        ],
+        "type": "multiply"
+      },
+      {
+        "kind": "a",
+        "labels": [
+          "l3",
+          "p4"
+        ],
+        "type": "bracket"
+      },
+      {
+        "kind": "a",
+        "labels": [
+          "l4",
+          "p5"
+        ],
+        "type": "bracket"
+      },
+      {
+        "children": [
+          6,
+          22,
+          23
+        ],
+        "type": "multiply"
+      },
+      {
+        "kind": "a",
+        "labels": [
+          "l3",
+          "p5"
+        ],
+        "type": "bracket"
+      },
+      {
+        "kind": "a",
+        "labels": [
+          "l4",
+          "p4"
+        ],
+        "type": "bracket"
+      },
+      {
+        "children": [
+          25,
+          26
+        ],
+        "type": "multiply"
+      },
+      {
+        "base": 16,
+        "exponent": 2,
+        "type": "power"
+      },
+      {
+        "children": [
+          17,
+          26
+        ],
+        "type": "multiply"
+      },
+      {
+        "base": 29,
+        "exponent": -1,
+        "type": "power"
+      },
+      {
+        "children": [
+          28,
+          30
+        ],
+        "type": "multiply"
+      },
+      {
+        "children": [
+          21,
+          24,
+          27,
+          31
+        ],
+        "type": "add"
+      },
+      {
+        "base": 2,
+        "exponent": -1,
+        "type": "power"
+      },
+      {
+        "children": [
+          1,
+          20,
+          32,
+          33
+        ],
+        "type": "multiply"
+      },
+      {
+        "children": [
+          19,
+          34
+        ],
+        "type": "add"
+      }
+    ],
+    "references": [],
+    "relations": [
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        -1,
+        -1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        -1,
+        -1,
+        -1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "root": 35,
+    "schema": "spinor-factor-dag-v1"
+  },
+  "source_nonzero_guards": [
+    {
+      "labels": [
+        "l1",
+        "l2",
+        "l3",
+        "l4",
+        "l5",
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5"
+      ],
+      "nodes": [
+        {
+          "kind": "a",
+          "labels": [
+            "p4",
+            "p5"
+          ],
+          "type": "bracket"
+        },
+        {
+          "kind": "a",
+          "labels": [
+            "l4",
+            "p4"
+          ],
+          "type": "bracket"
+        },
+        {
+          "children": [
+            0,
+            1
+          ],
+          "type": "multiply"
+        }
+      ],
+      "references": [],
+      "relations": [
+        [
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          -1,
+          -1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1,
+          -1,
+          -1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "root": 2,
+      "schema": "spinor-factor-dag-v1"
+    },
+    {
+      "labels": [
+        "l1",
+        "l2",
+        "l3",
+        "l4",
+        "l5",
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5"
+      ],
+      "nodes": [
+        {
+          "kind": "a",
+          "labels": [
+            "p1",
+            "p2"
+          ],
+          "type": "bracket"
+        }
+      ],
+      "references": [],
+      "relations": [
+        [
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          -1,
+          -1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1,
+          -1,
+          -1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "root": 0,
+      "schema": "spinor-factor-dag-v1"
+    },
+    {
+      "labels": [
+        "l1",
+        "l2",
+        "l3",
+        "l4",
+        "l5",
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5"
+      ],
+      "nodes": [
+        {
+          "kind": "a",
+          "labels": [
+            "p1",
+            "p2"
+          ],
+          "type": "bracket"
+        },
+        {
+          "kind": "a",
+          "labels": [
+            "l2",
+            "p1"
+          ],
+          "type": "bracket"
+        },
+        {
+          "children": [
+            0,
+            1
+          ],
+          "type": "multiply"
+        }
+      ],
+      "references": [],
+      "relations": [
+        [
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          -1,
+          -1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1,
+          -1,
+          -1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "root": 2,
+      "schema": "spinor-factor-dag-v1"
+    },
+    {
+      "labels": [
+        "l1",
+        "l2",
+        "l3",
+        "l4",
+        "l5",
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5"
+      ],
+      "nodes": [
+        {
+          "kind": "a",
+          "labels": [
+            "p4",
+            "p5"
+          ],
+          "type": "bracket"
+        }
+      ],
+      "references": [],
+      "relations": [
+        [
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          -1,
+          -1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1,
+          -1,
+          -1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "root": 0,
+      "schema": "spinor-factor-dag-v1"
+    }
+  ]
+}

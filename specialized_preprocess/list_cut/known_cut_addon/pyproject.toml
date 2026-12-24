@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=65", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spinor-known-cut"
+version = "0.1.0"
+description = "Opt-in reconstruction for registered historical N=4 cut regressions"
+requires-python = ">=3.10"
+dependencies = ["spinor-simplify>=2.0.3", "sympy>=1.12"]
+
+[tool.setuptools]
+packages = ["spinor_known_cut"]

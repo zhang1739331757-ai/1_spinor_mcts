@@ -1,0 +1,45 @@
+{
+  "name": "dual_zero_bridge_example",
+  "description": "Opt-in Dual Zero self-play Bridge expert (cascade direct tools + single-player PUCT using bundled bridge.pt)",
+  "total_seconds": 180.0,
+  "verify_after_solve": true,
+  "verify_seconds": 90.0,
+  "device": "cpu",
+  "preprocess": {
+    "enable_grouped_contraction": true,
+    "enable_local_exact_chart": false,
+    "enable_ring_factor": false,
+    "enable_little_group_split": false,
+    "enable_parameter_split": false,
+    "enable_loop_topology": false,
+    "enable_infinity_elimination": false
+  },
+  "direct": {
+    "allow_exact_chart": true,
+    "allow_legacy_chart": false,
+    "allow_pole_groups": false,
+    "allow_generic_closure": false,
+    "allow_mandelstam": false,
+    "chart_seconds": 45.0,
+    "leaf_schouten_seconds": 6.0,
+    "leaf_momentum_seconds": 6.0,
+    "leaf_chart_seconds": 3.0
+  },
+  "search": {
+    "enabled": true,
+    "mode": "learned",
+    "value": "constant",
+    "zero_series": "bridge",
+    "zero_route": "cascade",
+    "zero_batch_width": 1,
+    "max_rounds": 1,
+    "root_visits_per_round": 8,
+    "horizon": 2,
+    "tool_calls_per_round": 8,
+    "round_seconds": 60.0,
+    "candidate_limit": 24,
+    "structural_limit": 4,
+    "seed": 512,
+    "device": "cpu"
+  }
+}
